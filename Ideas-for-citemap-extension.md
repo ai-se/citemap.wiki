@@ -1,9 +1,9 @@
 |Index|Statement|Ref|Done|
 |--|--|--|--|
-|1|It is difficult to find significant distinctions between conference articles and journal articles.|[1]||
-|2|The primary means of publishing is in journals|[2]| |
-|3| Number of Authors Per paper versus number of papers published per year. |[3]| |
-|4| Number of Authors Per paper versus average cites per year. |[3]| |
+|1| It is difficult to find significant distinctions between conference articles and journal articles.|[1]|:white_check_mark:|
+|2| The primary means of publishing is in journals|[2]| |
+|3| Percent of Authors Per paper versus number of papers published per year. |[3]|:white_check_mark:|
+|4| Number of Authors Per paper versus average cites per year. |[3]|:white_check_mark:|
 |5| Number of authors each year. |[3]| |
 |6| Average growth of number of coauthors per paper. |[3]| |
 |7| Number of articles coauthored vs People Count. |[3]| |
