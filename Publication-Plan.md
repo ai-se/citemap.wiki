@@ -1,0 +1,3 @@
+- [ ] Citemap for conferences and Journals - TSE (In Progress, Expected Apr 25)
+- [ ] Ambiguities, Companions and Failed Endeavors. Points 10-16 [here](https://github.com/ai-se/citemap/wiki/Ideas-for-citemap-extension) - Immediately after TSE writing
+- [ ] Clustering authors based on where they publish, their cites and collaborators. Possible Community Detection 
