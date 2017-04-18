@@ -14,8 +14,7 @@
 |12|from nich. where will you publish next? divide your venues at some level of the tree. call each sub-tree a group. given an author who published in group[i], where are their next publications? define "next" via year of pub| | |
 |13| if we cluster authors by their topics , what is the mapping of author groups to venues? note that #12 could be seen as a specialization of #13 (since it reports where do they publish NEXT | |
 |14| is the se filed bifracting between conferences and journals (btw, your current result suggest that this is so. so this one is actually DONE). | | ✅ |
-|15| is there anything wrong with this division of SE. are folks who work solely in one group disadvantaged in any 
-way. e.g. further further publications? | | |
+|15| is there anything wrong with this division of SE. are folks who work solely in one group disadvantaged in anyway. e.g. further further publications? | | |
 |16| Pagerank to rank the top cited authors | [6] | |
 
 
