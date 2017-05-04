@@ -15,7 +15,8 @@
 |13| if we cluster authors by their topics , what is the mapping of author groups to venues? note that #12 could be seen as a specialization of #13 (since it reports where do they publish NEXT | |
 |14| is the se filed bifracting between conferences and journals (btw, your current result suggest that this is so. so this one is actually DONE). | | ✅ |
 |15| is there anything wrong with this division of SE. are folks who work solely in one group disadvantaged in anyway. e.g. further further publications? | | |
-|16| Pagerank to rank the top cited authors | [6] | |
+|16| Pagerank to rank the top cited authors | [6] | ✅ |
+|17| Recommend award nominees in SE | [7] | ✅ |
 
 
 * [1] Nuseibeh, B. (2011). Editorial: What makes a publication archival? IEEE Transactions on Software Engineering, 37(2), 145. doi:10.1109/TSE.2011.34.
@@ -24,3 +25,4 @@
 * [4] Hagen, N. T. (2014). Counting and comparing publication output with and without equalizing and inflationary bias. Journal of Informetrics, 8(2), 310-317.
 * [5] Raulamo-Jurvanen, P., Mantyla, M. V., & Garousi, V. (2015, October). Citation and Topic Analysis of the ESEM papers. In Empirical Software Engineering and Measurement (ESEM), 2015 ACM/IEEE International Symposium on (pp. 1-4). IEEE.
 * [6] Ding, Y., Yan, E., Frazho, A., & Caverlee, J. (2009). PageRank for ranking authors in co‐citation networks. Journal of the American Society for Information Science and Technology, 60(11), 2229-2243.
+* [7] [Facebook Image by Prem Devanbu](https://cloud.githubusercontent.com/assets/5582924/25689860/97e6416e-3059-11e7-9f3f-8123e66cbf66.png)
