@@ -11,12 +11,12 @@
 |9| Use [wordle](http://www.wordle.net/create) for topic terms|[5]| |
 |10| There is a strong coupling between conferences and journals prior to 2009. But post 2009 this phenomenon seems to disappear. Why is this so? Should the PC members be selected to avoid this niche or should the editorial boards of journals be changed? | [#42](https://github.com/ai-se/citemap/issues/42) | |
 |11|Conferences focus on a few topics to publish in but journals are more diverse in their choice of topics? Are some topics too advanced to be accepted by the PC? Are the journal topics too explicit that it cannot be restricted to the limitations of 10 pages in a conference? | [#47](https://github.com/ai-se/citemap/issues/47) | |
-|12|from nich. where will you publish next? divide your venues at some level of the tree. call each sub-tree a group. given an author who published in group[i], where are their next publications? define "next" via year of pub| | |
+|12|from nick. where will you publish next? divide your venues at some level of the tree. call each sub-tree a group. given an author who published in group[i], where are their next publications? define "next" via year of pub| | |
 |13| if we cluster authors by their topics , what is the mapping of author groups to venues? note that #12 could be seen as a specialization of #13 (since it reports where do they publish NEXT | |
 |14| is the se filed bifracting between conferences and journals (btw, your current result suggest that this is so. so this one is actually DONE). | | ✅ |
 |15| is there anything wrong with this division of SE. are folks who work solely in one group disadvantaged in anyway. e.g. further further publications? | | |
 |16| Pagerank to rank the top cited authors | [6] | ✅ |
-|17| Recommend award nominees in SE | [7] | ✅ |
+|17| Recommend award nominees in SE | [7] | |
 
 
 * [1] Nuseibeh, B. (2011). Editorial: What makes a publication archival? IEEE Transactions on Software Engineering, 37(2), 145. doi:10.1109/TSE.2011.34.
