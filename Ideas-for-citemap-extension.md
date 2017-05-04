@@ -1,7 +1,7 @@
 |Index|Statement|Ref|Done|
 |--|--|--|--|
 |1| It is difficult to find significant distinctions between conference articles and journal articles.|[1]|:white_check_mark:|
-|2| Do journals or conferences result in more cites/year for a paper?|[2]| |
+|2| Do journals or conferences result in more cites/year for a paper?|[2]|:white_check_mark:|
 |3| Percent of Authors Per paper versus number of papers published per year. |[3]|:white_check_mark:|
 |4| Number of Authors Per paper versus average cites per year. |[3]|:white_check_mark:|
 |5| Number of authors each year. |[3]|:white_check_mark:|
