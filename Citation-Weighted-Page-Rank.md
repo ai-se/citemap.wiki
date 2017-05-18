@@ -1,3 +1,5 @@
+## PageRank
+
 PageRank was initially developed by Page et.al.[1] in 1999. Ding et.al. propose a framework to modify PageRank to add a weight component[2]. The intrinsic nature of PageRank accounts for collaboration due to the underlying Markov chain. But to account for the individual contribution of an author we weigh the algorithm proportional to the total citations.
 The weighted PageRank of an author **a<sub>i</sub>** is defined as follows.
 
